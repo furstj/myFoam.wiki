@@ -1,0 +1,1 @@
+here will be brief description of compilation of the library
