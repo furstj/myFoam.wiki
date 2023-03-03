@@ -1,0 +1,4 @@
+Welcome to the myFoam wiki!
+
+[[QuickStart|Quick start]]
+
