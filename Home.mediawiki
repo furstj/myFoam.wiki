@@ -1,4 +1,5 @@
-Welcome to the myFoam wiki!
+Table of contents
 
-[[QuickStart|Quick start]]
+* [[Tutorials|Tutorials]] 
+
 
