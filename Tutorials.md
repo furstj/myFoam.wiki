@@ -13,8 +13,8 @@ The section gives brief description of tutorials from the `tutorials` directory.
 ## 2D inviscid hypersonic flow through over a cylinder - `hypersinocCylinder`
 ...
 
-## 2D flow through ERCOFTAC pump, MRF approach - 'ercoftacCentrifugalPump_MRF'
+## 2D flow through ERCOFTAC pump, MRF approach - `ercoftacCentrifugalPump_MRF`
 ...
 
-## 2D flow through ERCOFTAC pump, dynamic mesh approach - 'ercoftacCentrifugalPump_DyM'
+## 2D flow through ERCOFTAC pump, dynamic mesh approach - `ercoftacCentrifugalPump_DyM`
 ...
