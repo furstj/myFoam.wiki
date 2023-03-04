@@ -45,6 +45,16 @@ The convergence history can be extracted from the log file using `foamLog log.my
 ## `lowMachChannel`
 This tutorial shows the setup for 2D inviscid low Mach number flows through a channel with a circular arc bump at the lower wall. The case uses the same geometry, mesh, and boundary condition setup as the `transonicChannel` case. The differences are in the value of outlet pressure and in the numerical flux.
 
+## `axiBump`
+This is the axisymmetric transonic bump case from the NASA validation page. The description of the case can be found
+[here](https://turbmodels.larc.nasa.gov/axibump_val.html).
+The setup more less corresponds to `transonicChannel`. The difference is that a no-slip boundary condition is assumed at the lower wall. Moreover, the flow is viscous and the turbulence is modeled with a two-equation k-omega SST turbulence model.
+
+To run the tutorial, one has to run `getMesh.sh` at first. It downloads the mesh from NASA site and then it converts the mesh to OpenFOAM format. Then the calculation can be performed with `Allrun` script.
+
+![image](https://user-images.githubusercontent.com/2664966/222919867-a8d8f994-e726-49af-a48c-15738305c363.png)
+
+
 
 ## `hypersinocCylinder`
 2D inviscid hypersonic flow through over a cylinder - 
