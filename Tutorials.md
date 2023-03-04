@@ -46,11 +46,14 @@ The convergence history can be extracted from the log file using `foamLog log.my
 This tutorial shows the setup for 2D inviscid low Mach number flows through a channel with a circular arc bump at the lower wall. The case uses the same geometry, mesh, and boundary condition setup as the `transonicChannel` case. The differences are in the value of outlet pressure and in the numerical flux.
 
 
-## 2D inviscid hypersonic flow through over a cylinder - `hypersinocCylinder`
+## `hypersinocCylinder`
+2D inviscid hypersonic flow through over a cylinder - 
 ...
 
-## 2D flow through ERCOFTAC pump, MRF approach - `ercoftacCentrifugalPump_MRF`
+## `ercoftacCentrifugalPump_MRF`
+2D flow through ERCOFTAC pump, MRF approach - 
 ...
 
-## 2D flow through ERCOFTAC pump, dynamic mesh approach - `ercoftacCentrifugalPump_DyM`
+## `ercoftacCentrifugalPump_DyM`
+2D flow through ERCOFTAC pump, dynamic mesh approach - 
 ...
