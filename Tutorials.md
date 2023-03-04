@@ -56,7 +56,7 @@ To run the tutorial, one has to run `getMesh.sh` at first. It downloads the mesh
 
 
 
-## `hypersinocCylinder`
+## `hypersonicCylinder`
 2D inviscid hypersonic flow through over a cylinder - 
 ...
 
