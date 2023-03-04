@@ -16,6 +16,18 @@ The case uses structured mesh with 150x50 quadrilateral cells created with `bloc
 ## `lowMachChannel`
 This tutorial shows the setup for 2D inviscid low Mach number flows through a channel with a circular arc bump at the lower wall. The case uses the same geometry, mesh, and boundary condition setup as the `transonicChannel` case. The differences are in the value of outlet pressure and in the numerical flux.
 
+### Boundary conditions
+The flow is considered as inviscid with the equation of state for perfect gas. The boundary conditions are:
+* inlet: given total pressure _p0_ = 100 kPa, total temperature _T0_ = 288.15, and flow direction $dir$ = (1, 0).
+* outlet: given static pressure _p2_ = 73.7 kPa 
+* walls: non-permeable slip condition
+
+### Results
+The following image shows the distribution of Mach number in the channel. One can see a shock wave at the bump (at _x_ approx. 1.7). The thick line is the sonic line (i.e. _Ma_ = 1).
+
+![image](https://user-images.githubusercontent.com/2664966/222915562-a9d6c7b9-0309-465a-9a6d-8d086f288b5b.png)
+
+
 ## 2D inviscid hypersonic flow through over a cylinder - `hypersinocCylinder`
 ...
 
