@@ -20,6 +20,15 @@ The flow is considered as inviscid with the equation of state for perfect gas. T
 * outlet: given static pressure _p2_ = 73.7 kPa 
 * walls: non-permeable slip condition
 
+The computation setup in openFOAM is therefore:
+* p: `totalPressure` at the inlet, `fixedValue` at the outlet, `zeroGradient` at walls
+* T: `totalTemperature` at the inlet, `zeroGradient` at the outlet and walls
+* U: `subsonicInletTotal` at the inlet, `zeroGradient` at the outlet, `slip` at walls
+
+Notes:
+1. the `pressureInletVelocity` and its variants are not compatible with `myLusgsFoam` solver! Therefore the `subsonicInletTotal` should be used for velocity. It calculates the inlet velocity magnitude using Riemann invariants. The condition is compatible only with perfect gas EOS!
+2. the **realGas** branch of repository contains specific set of inlet/outlet boundary conditions.
+
 ### Results
 The following image shows the distribution of Mach number in the channel. One can see a shock wave at the bump (at _x_ approx. 1.7). The thick line is the sonic line (i.e. _Ma_ = 1).
 
