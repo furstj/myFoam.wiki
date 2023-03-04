@@ -13,8 +13,6 @@ The length of the channel is _L_ = 3m and the height is _H_ = 1m. There is a 1m 
 ![image](https://user-images.githubusercontent.com/2664966/222908506-45c28045-cd4c-438c-a361-7d0c263d5a7e.png)
 
 The case uses structured mesh with 150x50 quadrilateral cells created with `blockMesh` (see `system/blockMeshDict`).
-## `lowMachChannel`
-This tutorial shows the setup for 2D inviscid low Mach number flows through a channel with a circular arc bump at the lower wall. The case uses the same geometry, mesh, and boundary condition setup as the `transonicChannel` case. The differences are in the value of outlet pressure and in the numerical flux.
 
 ### Boundary conditions
 The flow is considered as inviscid with the equation of state for perfect gas. The boundary conditions are:
@@ -26,6 +24,17 @@ The flow is considered as inviscid with the equation of state for perfect gas. T
 The following image shows the distribution of Mach number in the channel. One can see a shock wave at the bump (at _x_ approx. 1.7). The thick line is the sonic line (i.e. _Ma_ = 1).
 
 ![image](https://user-images.githubusercontent.com/2664966/222915562-a9d6c7b9-0309-465a-9a6d-8d086f288b5b.png)
+
+The distribution of Mach number along the lower wall is extracted using standard postprocessing tools. It can be found in `postProcessing/surfaces/20000/Ma_lowerWall.raw`. Plot column 4 (Mach number) versus column 1 (_x_ coordinate)
+
+![image](https://user-images.githubusercontent.com/2664966/222916091-68218c77-d23d-45c6-93f4-64321bb83627.png)
+
+The convergence history can be extracted from the log file using `foamLog log.myLusgsFoam`.
+![image](https://user-images.githubusercontent.com/2664966/222916023-435b6cba-1a9d-40ad-be5f-86706bf51dfb.png)
+
+
+## `lowMachChannel`
+This tutorial shows the setup for 2D inviscid low Mach number flows through a channel with a circular arc bump at the lower wall. The case uses the same geometry, mesh, and boundary condition setup as the `transonicChannel` case. The differences are in the value of outlet pressure and in the numerical flux.
 
 
 ## 2D inviscid hypersonic flow through over a cylinder - `hypersinocCylinder`
